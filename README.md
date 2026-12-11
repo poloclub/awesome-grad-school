@@ -117,6 +117,8 @@ Advice and guidebook for thriving and surviving Ph.D. and graduate school. But f
 
 * [Dr. Scott Freitas: Landing Your ML PhD Dream Job](https://www.scottfreitas.com/blog/2022-phd-job-hunt)
 * [Dr. Scott Freitas: Top 60 ML Interview Questions](https://www.scottfreitas.com/blog/2022-ml-job-questions)
+* [AI Mock Interview: Free Online Interview Practice & Feedback](https://aimockinterview.app/)
+  * Free web tool for practicing job, grad school, and MBA admissions interviews with AI-generated questions and structured feedback.
 
 ## Giving Job Talks
 
