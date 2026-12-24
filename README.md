@@ -72,6 +72,7 @@ Advice and guidebook for thriving and surviving Ph.D. and graduate school. But f
 * [Casey Fiesler: Choosing a PhD Advisor | Questions to Ask to Find a Good PhD Supervisor](https://www.youtube.com/watch?v=z3It3oRYGMU)
 
 * [Andrew Kuznetsov: Questions to Ask a Prospective Ph.D. Advisor on Visit Day, With Thorough and Forthright Explanations](https://blog.ml.cmu.edu/2020/03/02/questions-to-ask-a-prospective-ph-d-advisor-on-visit-day-with-thorough-and-forthright-explanations/)
+* [Labweave: What 2,091 Lab Websites Tell You Before You Join, and What to Ask](https://labweave.co/blog/what-lab-websites-tell-you-before-you-join)
 
 
 ## General Advice
