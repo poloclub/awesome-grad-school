@@ -239,6 +239,7 @@ enhance visibility. 3: facilitate sharing. 4: broaden audience.
 * [CS PhD fellowship list (CMU)](https://www.cs.cmu.edu/~gradfellowships/)
 * [CS PhD fellowship list (GT)](https://ml.gatech.edu/fellowship-and-award-opportunities)
 * [Graduate Fellowship list (Johns Hopkins)](https://research.jhu.edu/rdt/funding-opportunities/graduate/)
+*  [Insurab: What fully funded scholarships actually cover](https://insurab.com/what-fully-funded-scholarships-cover/)
 
 ## Ph.D. Syllabi and Research Group Handbooks
 
